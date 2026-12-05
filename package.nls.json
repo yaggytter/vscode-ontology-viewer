@@ -1,6 +1,6 @@
 {
-  "extension.displayName": "Ontology Viewer — OWL & RDF Visual Editor",
-  "extension.description": "Visualize and safely edit OWL, RDF, RDFS, and SKOS ontologies in VS Code with an interactive schema diagram.",
+  "extension.displayName": "(Deprecated) Ontology Viewer — OWL & RDF Visual Editor",
+  "extension.description": "Deprecated: moved to Ontology-Driven Development (AkihiroYAGASAKI.ontology-driven-development). Visualize and safely edit OWL, RDF, RDFS, and SKOS ontologies in VS Code with an interactive schema diagram.",
   "extension.category": "Ontology Viewer",
   "command.openPreview.title": "Open Diagram Preview",
   "command.convertToTurtle.title": "Convert to Turtle for Editing...",

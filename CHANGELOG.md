@@ -6,6 +6,10 @@ All notable changes to the Ontology Viewer extension are documented in this file
 
 ## [Unreleased]
 
+## [0.5.2] — Deprecated: moved to Ontology-Driven Development
+
+This extension is deprecated and has moved to [Ontology-Driven Development](https://marketplace.visualstudio.com/items?itemName=AkihiroYAGASAKI.ontology-driven-development) (`AkihiroYAGASAKI.ontology-driven-development`). Please install it and uninstall Ontology Viewer. This release only adds the deprecation notice to the README, the Marketplace page, the display name and the description; the extension's behavior is unchanged from 0.5.1.
+
 ## [0.5.1] — Hands-on tutorials with Claude Code
 
 The extension itself is unchanged from 0.5.0; this release adds documentation and examples.

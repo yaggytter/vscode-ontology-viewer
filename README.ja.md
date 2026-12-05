@@ -1,5 +1,15 @@
 # Ontology Viewer for VS Code
 
+> ## 🎉 Ontology Viewer は [Ontology-Driven Development](https://marketplace.visualstudio.com/items?itemName=AkihiroYAGASAKI.ontology-driven-development) として、大幅にパワーアップして生まれ変わりました！
+>
+> **⚠️ 非推奨 — この拡張機能は [Ontology-Driven Development](https://marketplace.visualstudio.com/items?itemName=AkihiroYAGASAKI.ontology-driven-development) に移行しました。**
+> Ontology Viewer は今後メンテナンスされず、更新もありません。[Ontology-Driven Development](https://marketplace.visualstudio.com/items?itemName=AkihiroYAGASAKI.ontology-driven-development)（`AkihiroYAGASAKI.ontology-driven-development`）をインストールし、この拡張機能はアンインストールしてください。
+>
+> ## 🎉 Ontology Viewer has been reborn as [Ontology-Driven Development](https://marketplace.visualstudio.com/items?itemName=AkihiroYAGASAKI.ontology-driven-development), with major new powers!
+>
+> **⚠️ Deprecated — this extension has moved to [Ontology-Driven Development](https://marketplace.visualstudio.com/items?itemName=AkihiroYAGASAKI.ontology-driven-development).**
+> Ontology Viewer is no longer maintained and will receive no further updates. Please install [Ontology-Driven Development](https://marketplace.visualstudio.com/items?itemName=AkihiroYAGASAKI.ontology-driven-development) (`AkihiroYAGASAKI.ontology-driven-development`) and uninstall this extension.
+
 [English](README.md)
 
 [![CI](https://github.com/yaggytter/vscode-ontology-viewer/actions/workflows/ci.yml/badge.svg)](https://github.com/yaggytter/vscode-ontology-viewer/actions/workflows/ci.yml)

@@ -1,6 +1,6 @@
 {
-  "extension.displayName": "Ontology Viewer — OWL・RDF ビジュアルエディター",
-  "extension.description": "OWL・RDF・RDFS・SKOS オントロジーを対話的なスキーマ図で可視化し、安全に編集できる VS Code 拡張機能です。",
+  "extension.displayName": "（非推奨）Ontology Viewer — OWL・RDF ビジュアルエディター",
+  "extension.description": "非推奨: Ontology-Driven Development（AkihiroYAGASAKI.ontology-driven-development）に移行しました。OWL・RDF・RDFS・SKOS オントロジーを対話的なスキーマ図で可視化し、安全に編集できる VS Code 拡張機能です。",
   "extension.category": "Ontology Viewer",
   "command.openPreview.title": "図でプレビューを開く",
   "command.convertToTurtle.title": "編集用に Turtle へ変換...",
