@@ -6,6 +6,10 @@ Ontology Viewerの主な変更を記録しています。
 
 ## [Unreleased]
 
+## [0.5.2] — 非推奨: Ontology-Driven Development へ移行
+
+この拡張機能は非推奨となり、[Ontology-Driven Development](https://marketplace.visualstudio.com/items?itemName=AkihiroYAGASAKI.ontology-driven-development)（`AkihiroYAGASAKI.ontology-driven-development`）に移行しました。新しい拡張機能をインストールし、Ontology Viewer はアンインストールしてください。このリリースでは README・Marketplace ページ・表示名・説明に非推奨の案内を加えただけで、拡張機能の動作は 0.5.1 から変わっていません。
+
 ## [0.5.1] — Claude Code で動かす実践チュートリアル
 
 拡張機能そのものは 0.5.0 から変わっていません。このリリースでは、ドキュメントとサンプルを追加しました。

@@ -2,7 +2,7 @@
   "name": "ontology-viewer",
   "displayName": "%extension.displayName%",
   "description": "%extension.description%",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "publisher": "AkihiroYAGASAKI",
   "author": {
     "name": "yaggytter",
